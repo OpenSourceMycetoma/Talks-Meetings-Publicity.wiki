@@ -1,0 +1,1 @@
+World NTD Day is a good time to highlight the project each year. For suggested text see [a tweet sent for this in 2024](https://twitter.com/MycetOS/status/1752455453420749129) and [the relevant issue](https://github.com/OpenSourceMycetoma/Monthly-zoom-meetings/issues/16).
